@@ -1,0 +1,32 @@
+{
+  "processes": [
+    {
+      "name": "P1",
+      "arrival": 0,
+      "burst": 17,
+      "priority": 4,
+      "quantum": 7
+    },
+    {
+      "name": "P2",
+      "arrival": 2,
+      "burst": 6,
+      "priority": 7,
+      "quantum": 9
+    },
+    {
+      "name": "P3",
+      "arrival": 5,
+      "burst": 11,
+      "priority": 3,
+      "quantum": 4
+    },
+    {
+      "name": "P4",
+      "arrival": 15,
+      "burst": 4,
+      "priority": 6,
+      "quantum": 6
+    }
+  ]
+}
